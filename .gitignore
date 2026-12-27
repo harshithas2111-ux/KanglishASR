@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+@"
+>>>>>>> ae3415787901abb8334ae42594bd621b7083e1f5
 venv/
 __pycache__/
 *.pyc
@@ -18,3 +22,7 @@ outputs/
 
 .ipynb_checkpoints/
 .DS_Store
+<<<<<<< HEAD
+=======
+"@ | Set-Content .gitignore
+>>>>>>> ae3415787901abb8334ae42594bd621b7083e1f5
